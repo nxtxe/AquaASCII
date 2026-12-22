@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#000000"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><title>AquaASCII</title><link rel="stylesheet" href="style.css"></head><body>
+<main id="stage" aria-label="ASCII aquarium"><canvas id="tank" width="225" height="225"></canvas></main>
+<section id="panel" hidden><h1>AquaASCII <small>40 mm · v0.1</small></h1><p>Place the cube over the square. Measure its edge with a ruler, then adjust to exactly 40 mm.</p>
+<label>Square size <output id="sizeOut"></output><input id="size" type="range" min="40" max="700" step="1"></label>
+<label>Horizontal offset <output id="xOut"></output><input id="x" type="range" min="-400" max="400" step="1"></label>
+<label>Vertical offset <output id="yOut"></output><input id="y" type="range" min="-400" max="400" step="1"></label>
+<div class="buttons"><button id="mirror">Mirror X</button><button id="rotate">Rotate 90°</button><button id="reset">Reset</button><button id="full">Fullscreen</button></div>
+<p id="orientation"></p><button id="done">Save & start aquarium</button><p class="hint">Tap the screen twice to reopen settings. Turn off auto-lock in phone settings if needed.</p></section>
+<script src="app.js"></script></body></html>

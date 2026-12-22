@@ -1,0 +1,10 @@
+services:
+  aquaascii:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: aquaascii:local
+    container_name: aquaascii
+    ports:
+      - "${AQUAASCII_PORT:-8095}:80"
+    restart: unless-stopped
